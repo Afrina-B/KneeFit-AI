@@ -12,6 +12,7 @@ env/
 data/
 dataset/
 datasets/
+demo_data/
 *.npz
 *.nii
 *.nii.gz
@@ -34,6 +35,7 @@ logs/
 
 # Environment variables
 .env
+.env.*
 
 # Node
 node_modules/
