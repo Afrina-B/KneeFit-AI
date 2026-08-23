@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML datasets
+data/
+dataset/
+datasets/
+*.npz
+*.nii
+*.nii.gz
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+models/
+checkpoints/
+
+# nnU-Net
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+
+# Node
+node_modules/
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
